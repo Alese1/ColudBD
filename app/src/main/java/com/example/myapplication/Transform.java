@@ -1,15 +1,11 @@
 package com.example.myapplication;
 
 public class Transform {
-    /**
-     * Безопасно переводит строку в число.
-     * Если введено не число, возвращает значение по умолчанию.
-     */
-    public static int parseIntOrDefault(String text, int defaultNumber) {
+    public static int parseIntOrDefault(String text, int defaultVal) {
         try {
             return Integer.parseInt(text);
         } catch (NumberFormatException e) {
-            return defaultNumber;
+            return defaultVal;
         }
     }
 }

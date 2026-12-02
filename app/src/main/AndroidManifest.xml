@@ -2,6 +2,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <!-- Разрешение на интернет для Firebase (если его нет) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
     <application
         android:allowBackup="true"
         android:icon="@mipmap/ic_launcher"
@@ -11,8 +14,26 @@
         android:theme="@style/Theme.MyApplication"
         tools:targetApi="31">
 
+        <!-- Экран загрузки -->
+        <activity
+            android:name=".LoadedUserDataActivity"
+            android:exported="false" />
+
+        <!-- Обычная активити (если нужна) -->
         <activity
             android:name=".MainActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- Активити пользователя (если нужна) -->
+        <activity
+            android:name=".UserActivity"
+            android:exported="false"
+            android:screenOrientation="portrait" />
+
+        <!-- ГЛАВНЫЙ ЭКРАН (Вход/Регистрация) -->
+        <activity
+            android:name=".SignActivity"
             android:exported="true"
             android:screenOrientation="portrait">
             <intent-filter>
@@ -20,11 +41,6 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-
-        <activity
-            android:name=".UserActivity"
-            android:exported="false"
-            android:screenOrientation="portrait" />
 
     </application>
 </manifest>

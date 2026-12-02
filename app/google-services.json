@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "1083652111777",
+    "firebase_url": "https://shestakov-1d6f0-default-rtdb.firebaseio.com",
+    "project_id": "shestakov-1d6f0",
+    "storage_bucket": "shestakov-1d6f0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1083652111777:android:6a331e9078e0a5e3541fe0",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDj66-EadIbrBal9fi8c8O2QzwMUmjxTFM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

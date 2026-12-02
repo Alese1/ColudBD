@@ -1,7 +1,18 @@
 <resources>
-    <string name="app_name">Cloud1</string>
-    <string name="save">Сохранить</string>
+    <string name="app_name">My Application</string>
+    <string name="signIn">Вход</string>
+    <string name="loginHint">Логин</string>
+    <string name="passwordHint">Пароль</string>
+    <string name="goSignIn">Войти</string>
+    <string name="NullParametersMessage">Не все поля заполненны!</string>
+    <string name="CantSignInMessage">Неверный логин или пароль</string>
+
+    <!-- Добавленные строки для регистрации -->
     <string name="nameHint">Имя</string>
-    <string name="stateHint">Статус</string>
     <string name="ageHint">Возраст</string>
-</resources>
+    <string name="stateHint">Статус</string>
+    <string name="goSignUp">Зарегистрироваться</string>
+    <string name="save">Сохранить</string>
+
+    <string name="UserExistMessage">Пользователь существует</string>
+</resources> <!-- ВОТ ЭТОТ ТЕГ ДОЛЖЕН БЫТЬ В САМОМ КОНЦЕ -->

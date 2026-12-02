@@ -13,6 +13,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+
 public class MainActivity extends AppCompatActivity {
 
     // Переменные панели
@@ -36,7 +37,7 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
 
-        new UserStaticInfo(); // Инициализация списка
+        new UserStaticInfo();
         Init();
     }
 
