@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Мессенджер</string>
+
+    <string name="signIn">Вход</string>
+    <string name="signUp">Регистрация</string>
+    <string name="loginHint">Логин</string>
+    <string name="passwordHint">Пароль</string>
+    <string name="goSignIn">Войти</string>
+    <string name="goSignUp">Зарегистрироваться</string>
+    <string name="nameHint">Имя</string>
+    <string name="stateHint">Статус</string>
+    <string name="ageHint">Возраст</string>
+    <string name="save">Сохранить</string>
+
+    <string name="chooseUser">Выберите пользователя</string>
+    <string name="stateSignalLabel">Отображаемый статус</string>
+    <string name="stateOnline">В сети</string>
+    <string name="stateAway">Отошёл</string>
+    <string name="stateOffline">Не в сети</string>
+    <string name="NullParametersMessage">Не все поля заполнены!</string>
+    <string name="UserExistMessage">Пользователь существует</string>
+    <string name="CantSignInMessage">Неверный логин или пароль</string>
+    <string name="DbAccessError">Нет доступа к базе данных. Проверьте подключение и правила Firebase.</string>
+    <string name="LoadingMessage">Загрузка данных…</string>
+</resources>
